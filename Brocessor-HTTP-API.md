@@ -48,7 +48,7 @@ Use this _N_ times in case the default ASIO driver (and _N-1_ following drivers)
 
 #Device-specific requests
 
-For device handling use **"target"** : _<device_type>_.
+For device handling use **"target"** : _device_type_.
 Supported device types:
 
 * Synth
@@ -63,14 +63,14 @@ If no specified device is present, request is silently ignored.
 
 For every control you want to set, add an entry to **"state"** array:
 > {
->    "control" : _"<control_name>"_,
->    "value"   : _"<value>"_
+>    "control" : _"control_name"_,
+>    "value"   : _"value"_
 > }
 
 ##Synth
-* **"freq"** - synth frequency. Expects _<frequency>_ value. 
-* **"amp"**  - synth amplitude. Expects _<amplitude>_ value.
-* **"function"** - waveform function. Expects _<expression>_.
+* **"freq"** - synth frequency. Expects _frequency_ value. 
+* **"amp"**  - synth amplitude. Expects _amplitude_ value.
+* **"function"** - waveform function. Expects _expression_.
 
 > {
 >    "target" : "synth",
@@ -92,12 +92,12 @@ For every control you want to set, add an entry to **"state"** array:
 > } 
 
 ##Transform
-* **"amp_in"** - input amplitude ( _<amplitude>_ value ). 
-* **"amp_out"**  - output amplitude ( _<amplitude>_ value ).
-* **"function"** - transform function ( _<expression>_ ).
+* **"amp_in"** - input amplitude ( _amplitude_ value ). 
+* **"amp_out"**  - output amplitude ( _amplitude_ value ).
+* **"function"** - transform function ( _expression_ ).
 
 ##Filter
-* **"function"** - filter frequency response function ( _<expression>_ ).
+* **"function"** - filter frequency response function ( _expression_ ).
 
 ##Mixer
 Instead of **"control"**, specify **"in"** and **"out"** (integers) to pick a volume knob:
